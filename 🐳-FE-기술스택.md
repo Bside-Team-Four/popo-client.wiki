@@ -74,11 +74,14 @@
 ### `Github Action`
 
 - CI
+
     - lint
     - unit test
     - e2e test(cypress)
-    - code coverage([codecov](https://about.codecov.io/))
-    - 추가적인건 고려중…
+    - code coverage(codecov)
+    - lighthouse
+    - next bundle size
+    - chatgpt review
 - CD
     - 배포(Vercel 사용할 것 같음)
 
